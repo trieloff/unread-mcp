@@ -1,5 +1,7 @@
 # Unread MCP Server
 
+![A mole in a pith helmet digs through layers of newspaper with a torch](https://raw.githubusercontent.com/trieloff/unread-mcp/main/docs/hero.webp)
+
 A read-only Model Context Protocol (MCP) server for searching your Unread RSS reader database. This server provides keyword-based fulltext search capabilities for articles stored in the Unread app.
 
 ## Features
